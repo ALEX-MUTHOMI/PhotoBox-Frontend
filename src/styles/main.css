@@ -92,7 +92,8 @@ button {
 .sidebar-panel,
 .panel-card,
 .hero-panel,
-.metric-card {
+.metric-card,
+.security-banner {
   background: var(--panel);
   border: 1px solid var(--line);
   border-radius: 22px;
@@ -101,8 +102,15 @@ button {
 
 .sidebar-panel,
 .panel-card,
-.metric-card {
+.metric-card,
+.security-banner {
   padding: 20px;
+}
+
+.security-banner {
+  background:
+    linear-gradient(135deg, rgba(11, 18, 12, 0.98), rgba(15, 36, 18, 0.92)),
+    radial-gradient(circle at right top, rgba(51, 209, 122, 0.14), transparent 34%);
 }
 
 .main-panel {
@@ -219,6 +227,11 @@ p {
   border-radius: 999px;
   font-size: 0.86rem;
   border: 1px solid var(--line);
+}
+
+.security-note {
+  color: var(--muted);
+  font-size: 0.92rem;
 }
 
 .status-ready {
