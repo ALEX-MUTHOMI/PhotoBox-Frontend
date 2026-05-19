@@ -1,5 +1,6 @@
 <script setup>
 import AppShell from "../components/AppShell.vue";
+import SecurityBanner from "../components/SecurityBanner.vue";
 
 const metrics = [
   { label: "Active Events", value: "18", meta: "+3 this month" },
@@ -21,6 +22,8 @@ const activity = [
     title="Dashboard Overview"
     subtitle="Operational visibility for events, uploads, archives, and plan usage."
   >
+    <SecurityBanner />
+
     <section class="card-grid">
       <article v-for="metric in metrics" :key="metric.label" class="metric-card">
         <p class="eyebrow">{{ metric.label }}</p>
